@@ -9,7 +9,7 @@
 <h2 align="center">Hi, I'm R 🌠</h2>
 
 <p align="center">
-  Interested in space, satellite imagery, Unity / VRChat, and AI tools.<br />
+  Interested in space, satellite imagery, Unity / VRChat, automotive &amp; embedded systems, and AI tools.<br />
   I enjoy exploring new technologies and building personal projects and practical tools.
 </p>
 
@@ -17,7 +17,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-en-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/focus-en-light.svg" />
-    <img src="./assets/focus-en-light.svg" width="100%" alt="Focus areas: Space and Satellite, Unity and VRChat, AI and MCP Tools" />
+    <img src="./assets/focus-en-light.svg" width="100%" alt="Focus areas: Space & Satellite, Unity & VRChat / 3D, Automotive & Systems, AI & MCP Tools" />
   </picture>
 </p>
 

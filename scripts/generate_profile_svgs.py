@@ -38,6 +38,15 @@ THEMES = {
                 "tag_ink": "#9F5B81",
             },
             {
+                "bg_start": "#F4F7FE",
+                "bg_end": "#ECF1FC",
+                "border": "#D6E0F5",
+                "icon_bg": "#E4ECFC",
+                "icon_stroke": "#5470B0",
+                "tag_bg": "#E8EFFD",
+                "tag_ink": "#4D69A8",
+            },
+            {
                 "bg_start": "#F7F6FE",
                 "bg_end": "#F4EEF9",
                 "border": "#E2D6F2",
@@ -93,6 +102,15 @@ THEMES = {
                 "tag_ink": "#F2B3D1",
             },
             {
+                "bg_start": "#181C2C",
+                "bg_end": "#1C2135",
+                "border": "#344062",
+                "icon_bg": "#242C48",
+                "icon_stroke": "#9DBDF8",
+                "tag_bg": "#212944",
+                "tag_ink": "#9DBDF8",
+            },
+            {
                 "bg_start": "#1B192B",
                 "bg_end": "#211C32",
                 "border": "#3A3359",
@@ -122,54 +140,68 @@ THEMES = {
 
 FOCUS_COPY = {
     "ja": {
-        "aria": "関心のある分野：宇宙・衛星画像、Unity・VRChat、AIツール",
+        "aria": "関心のある分野：宇宙・衛星画像、Unity・VRChat / 3D、車載・組込み・OS、AI・MCPツール",
         "cards": [
             {
                 "tag": "EARTH &amp; SPACE",
                 "tag_w": 96,
                 "title": "宇宙・衛星画像",
-                "line1": "宇宙技術や衛星データから見える",
-                "line2": "地球の姿を追い、解析ツールを制作",
+                "line1": "宇宙技術や衛星データから見える地球の姿を追い、",
+                "line2": "光学衛星画像の取得・解析ツールを制作",
             },
             {
                 "tag": "XR &amp; WORLDS",
                 "tag_w": 88,
-                "title": "Unity・VRChat",
-                "line1": "バーチャル空間でのものづくりや",
-                "line2": "ワールド・XR 補助ツールを開発",
+                "title": "Unity・VRChat / 3D",
+                "line1": "バーチャル空間のものづくりや 3D アクセサリー、",
+                "line2": "アセット管理・ワールド・XR 補助ツールを開発",
+            },
+            {
+                "tag": "SYSTEMS &amp; AUTO",
+                "tag_w": 106,
+                "title": "車載・組込み・OS",
+                "line1": "車載 Linux 基盤や Apple Silicon 向け軽量 VM、",
+                "line2": "クロスプラットフォームのシステムツールを開発",
             },
             {
                 "tag": "AI &amp; MCP",
                 "tag_w": 68,
-                "title": "AI ツール",
-                "line1": "開発や日常作業を支える AI を活用し",
-                "line2": "実用的なワークフローを模索",
+                "title": "AI・MCP ツール",
+                "line1": "開発や日常作業を支える AI・MCP サーバーを活用し、",
+                "line2": "無理なく使える実用ワークフローを模索",
             },
         ],
     },
     "en": {
-        "aria": "Focus areas: Space and Satellite, Unity and VRChat, AI and MCP Tools",
+        "aria": "Focus areas: Space &amp; Satellite, Unity &amp; VRChat / 3D, Automotive &amp; Systems, AI &amp; MCP Tools",
         "cards": [
             {
                 "tag": "EARTH &amp; SPACE",
                 "tag_w": 96,
                 "title": "Space &amp; Satellite",
-                "line1": "Exploring Earth observation and",
-                "line2": "building satellite imagery tools.",
+                "line1": "Exploring Earth observation and space technology,",
+                "line2": "building optical satellite imagery &amp; GIS tools.",
             },
             {
                 "tag": "XR &amp; WORLDS",
                 "tag_w": 88,
-                "title": "Unity &amp; VRChat",
-                "line1": "Creating virtual spaces, worlds,",
-                "line2": "and practical XR &amp; Unity helpers.",
+                "title": "Unity &amp; VRChat / 3D",
+                "line1": "Creating 3D avatar accessories, asset managers,",
+                "line2": "and practical VRChat world &amp; XR helpers.",
+            },
+            {
+                "tag": "SYSTEMS &amp; AUTO",
+                "tag_w": 106,
+                "title": "Automotive &amp; Systems",
+                "line1": "Building automotive Linux retrofits, lightweight",
+                "line2": "macOS VMs, and cross-platform desktop apps.",
             },
             {
                 "tag": "AI &amp; MCP",
                 "tag_w": 68,
                 "title": "AI &amp; MCP Tools",
-                "line1": "Integrating AI and MCP tools into",
-                "line2": "practical everyday workflows.",
+                "line1": "Integrating AI assistants and MCP servers into",
+                "line2": "dependable everyday development workflows.",
             },
         ],
     },
@@ -190,6 +222,12 @@ def focus_icon_svg(index: int, stroke: str) -> str:
       <path d="M 35 24.5 L 44.5 29.8 L 44.5 40.2 L 35 45.5 L 25.5 40.2 L 25.5 29.8 Z" fill="none" stroke="{stroke}" stroke-width="1.6" stroke-linejoin="round" />
       <path d="M 25.5 29.8 L 35 35 L 44.5 29.8 M 35 35 L 35 45.5" fill="none" stroke="{stroke}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
       <circle cx="44.5" cy="25.5" r="1.3" fill="{stroke}" />"""
+    if index == 2:
+        # Automotive gauge arc / embedded system chip
+        return f"""
+      <path d="M 26 40 A 10 10 0 1 1 44 40" fill="none" stroke="{stroke}" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M 35 36 L 40.5 30.5" fill="none" stroke="{stroke}" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="35" cy="36" r="2" fill="{stroke}" />"""
     # 4-point star + 2 micro stars
     return f"""
       <path d="M 34 25 L 36.2 31.8 L 43 34 L 36.2 36.2 L 34 43 L 31.8 36.2 L 25 34 L 31.8 31.8 Z" fill="none" stroke="{stroke}" stroke-width="1.6" stroke-linejoin="round" />
@@ -198,16 +236,16 @@ def focus_icon_svg(index: int, stroke: str) -> str:
 
 
 def generate_focus_svg(lang: str, theme_name: str) -> str:
-    """Build the 3-column focus areas SVG card strip."""
+    """Build the 2x2 focus areas SVG card grid."""
     t = THEMES[theme_name]
     copy = FOCUS_COPY[lang]
-    card_w = 262
-    card_h = 146
-    xs = [1, 279, 557]
+    card_w = 401
+    card_h = 135
+    positions = [(1, 1), (418, 1), (1, 150), (418, 150)]
 
     defs_lines = []
     cards_markup = []
-    for idx, x in enumerate(xs):
+    for idx, (x, y) in enumerate(positions):
         fc = t["focus_cards"][idx]
         cc = copy["cards"][idx]
         grad_id = f"focus-bg-{idx}"
@@ -220,19 +258,19 @@ def generate_focus_svg(lang: str, theme_name: str) -> str:
         tag_x = card_w - 18 - cc["tag_w"]
         tag_cx = tag_x + cc["tag_w"] / 2
         icon_markup = focus_icon_svg(idx, fc["icon_stroke"])
-        cards_markup.append(f"""  <g transform="translate({x}, 1)">
+        cards_markup.append(f"""  <g transform="translate({x}, {y})">
     <rect width="{card_w}" height="{card_h}" rx="16" fill="url(#{grad_id})" stroke="{fc['border']}" stroke-width="1.25" />
     <rect x="18" y="18" width="34" height="34" rx="10" fill="{fc['icon_bg']}" />{icon_markup}
     <rect x="{tag_x}" y="24" width="{cc['tag_w']}" height="20" rx="10" fill="{fc['tag_bg']}" />
     <text x="{tag_cx:.1f}" y="37.5" text-anchor="middle" font-family="{FONT_FAMILY}" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="{fc['tag_ink']}">{cc['tag']}</text>
-    <text x="18" y="76" font-family="{FONT_FAMILY}" font-size="14.5" font-weight="700" fill="{t['primary_ink']}">{cc['title']}</text>
-    <text x="18" y="100" font-family="{FONT_FAMILY}" font-size="11.5" fill="{t['secondary_ink']}">{cc['line1']}</text>
-    <text x="18" y="119" font-family="{FONT_FAMILY}" font-size="11.5" fill="{t['secondary_ink']}">{cc['line2']}</text>
+    <text x="18" y="74" font-family="{FONT_FAMILY}" font-size="14.5" font-weight="700" fill="{t['primary_ink']}">{cc['title']}</text>
+    <text x="18" y="96" font-family="{FONT_FAMILY}" font-size="11.5" fill="{t['secondary_ink']}">{cc['line1']}</text>
+    <text x="18" y="114" font-family="{FONT_FAMILY}" font-size="11.5" fill="{t['secondary_ink']}">{cc['line2']}</text>
   </g>""")
 
     defs_block = "\n".join(defs_lines)
     cards_block = "\n".join(cards_markup)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="820" height="148" viewBox="0 0 820 148" role="img" aria-label="{copy['aria']}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="820" height="286" viewBox="0 0 820 286" role="img" aria-label="{copy['aria']}">
   <defs>
 {defs_block}
   </defs>

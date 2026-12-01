@@ -9,7 +9,7 @@
 <h2 align="center">こんにちは、R です 🌠</h2>
 
 <p align="center">
-  宇宙・衛星画像、Unity / VRChat、AI ツールに関心があります。<br />
+  宇宙・衛星画像、Unity / VRChat、車載・組込み OS、AI ツールに関心があります。<br />
   気になった技術を調べながら、個人開発や実用ツールの試作・配布を行っています。
 </p>
 
@@ -17,7 +17,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-ja-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/focus-ja-light.svg" />
-    <img src="./assets/focus-ja-light.svg" width="100%" alt="関心のある分野：宇宙・衛星画像、Unity・VRChat、AI ツール" />
+    <img src="./assets/focus-ja-light.svg" width="100%" alt="関心のある分野：宇宙・衛星画像、Unity・VRChat / 3D、車載・組込み・OS、AI・MCP ツール" />
   </picture>
 </p>
 
