@@ -244,6 +244,7 @@ def generate_focus_svg(lang: str, theme_name: str) -> str:
 TECH_ITEMS = [
     ("Python", 80, "lavender", "#9B7CC8"),
     ("C#", 56, "blush", "#D67CA8"),
+    ("C++", 62, "periwinkle", "#6E90D8"),
     ("TypeScript", 102, "periwinkle", "#7A92D6"),
     ("Swift", 68, "blush", "#DF8A9C"),
     ("Unity", 68, "lavender", "#9C7DC2"),
@@ -274,7 +275,7 @@ def generate_tech_stack_svg(theme_name: str) -> str:
         cursor_x += width + gap
 
     pills_block = "\n".join(pills)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="820" height="44" viewBox="0 0 820 44" role="img" aria-label="Tech stack: Python, C#, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="820" height="44" viewBox="0 0 820 44" role="img" aria-label="Tech stack: Python, C#, C++, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js">
 {pills_block}
 </svg>
 '''

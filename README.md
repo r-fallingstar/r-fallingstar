@@ -25,7 +25,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img src="./assets/tech-stack-light.svg" width="100%" alt="Python, C#, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js" />
+    <img src="./assets/tech-stack-light.svg" width="100%" alt="Python, C#, C++, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js" />
   </picture>
 </p>
 
@@ -39,15 +39,23 @@
 
 ### ✦ 主な制作物
 
-#### [VRC Asset Manager](https://booth.pm/ja/items/9201818) — *Windows App & Unity VPM Bridge*
+#### [VRC Asset Manager](https://booth.pm/ja/items/9201818) — *Cross-Platform App (Windows / macOS / Linux) & Unity VPM Bridge*
 
-VRChat 改変用にダウンロードしたアバター・衣装・髪型・ツール・テクスチャなどを、Windows 上で一括整理・管理できるデスクトップアプリです（基本無料・支援者版あり）。
+VRChat 改変用にダウンロードしたアバター・衣装・髪型・ツール・テクスチャなどを、Windows・macOS・Linux 上で一括整理・管理できるデスクトップアプリです（基本無料・支援者版あり）。
 
 - ZIP・`.unitypackage`・解凍済みフォルダをまとめて管理し、BOOTH 商品ページやサムネイル画像と紐付けて直感的に探せます。
 - ジャンル・ショップ別の整理やタグ・メモ管理に加え、BOOTH 以外の配布物や自作アセットにも対応しています。
-- 公式 VPM パッケージ（`com.fallingstar.vrc-asset-manager-bridge`）により、Unity Editor へのワンクリック導入と「導入済みアセット」タブでのビジュアル管理が可能です。
+- `v1.2.0` から Windows・macOS・Linux のクロスプラットフォーム配信に対応し、公式 VPM パッケージ（`com.fallingstar.vrc-asset-manager-bridge` `0.1.3`）で Unity Editor へのワンクリック導入・導入済みアセット管理を行えます。
 
 [BOOTH で見る ↗](https://booth.pm/ja/items/9201818) &nbsp;·&nbsp; [Unity VPM 追加ページ ↗](https://r-fallingstar.github.io/VRC-Asset-Manager-vpm/) &nbsp;·&nbsp; [更新履歴・リリースノート ↗](https://github.com/r-fallingstar/VRC-Asset-Manager-updates/releases)
+
+#### [DashTsumugi](https://github.com/r-fallingstar/DashTsumugi) — *Open Automotive Platform (Pre-Alpha)*
+
+「愛車はそのまま、ナビを新しく。」をテーマに、純正ナビの換装が難しい車両向けに設計している軽量・モジュラーなオープンソース車載インフォテインメント後付けプラットフォーム（C++20 / Linux / GPL-3.0）です。
+
+- スマートフォン連携（Android Auto / Apple CarPlay 等）や低遅延描画・高速起動を目標に設計しています。
+- 純正ディスプレイや車両機能を活かしつつ、車速・GNSS などの車両センサー統合とローカルファースト動作を目指しています。
+- 現在は実験的な pre-alpha 段階で、Raspberry Pi 3 B+ 上の Buildroot ベンチイメージ起動検証を進めています（実車搭載・検証は未実施）。
 
 #### [Satellite_Image_Downloader](https://github.com/r-fallingstar/Satellite_Image_Downloader) — *Earth Imagery Studio*
 

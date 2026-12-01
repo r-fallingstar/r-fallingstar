@@ -25,7 +25,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img src="./assets/tech-stack-light.svg" width="100%" alt="Python, C#, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js" />
+    <img src="./assets/tech-stack-light.svg" width="100%" alt="Python, C#, C++, TypeScript, Swift, Unity, QGIS, HTML / CSS, Node.js" />
   </picture>
 </p>
 
@@ -39,15 +39,23 @@
 
 ### ✦ Projects
 
-#### [VRC Asset Manager](https://booth.pm/ja/items/9201818) — *Windows App & Unity VPM Bridge*
+#### [VRC Asset Manager](https://booth.pm/ja/items/9201818) — *Cross-Platform App (Windows / macOS / Linux) & Unity VPM Bridge*
 
-A Windows desktop app for organizing VRChat avatar assets, outfits, hairstyles, tools, and textures in one library (free base edition with optional supporter edition).
+A cross-platform desktop app (Windows / macOS / Linux) for organizing VRChat avatar assets, outfits, hairstyles, tools, and textures in one library (free base edition with optional supporter edition).
 
 - Manage ZIP archives, `.unitypackage` files, and extracted folders while linking them with BOOTH product pages and thumbnails.
 - Organize by category, creator shop, tags, and notes—including custom or non-BOOTH assets.
-- Pairs with the official VPM bridge (`com.fallingstar.vrc-asset-manager-bridge`) for one-click Unity imports and an "Installed Assets" visual tab inside Unity Editor.
+- `v1.2.0` expands delivery across Windows, macOS, and Linux, pairing with the official VPM bridge (`com.fallingstar.vrc-asset-manager-bridge` `0.1.3`) for one-click Unity imports and an "Installed Assets" visual tab.
 
 [View on BOOTH ↗](https://booth.pm/ja/items/9201818) &nbsp;·&nbsp; [Unity VPM Page ↗](https://r-fallingstar.github.io/VRC-Asset-Manager-vpm/) &nbsp;·&nbsp; [Release Notes ↗](https://github.com/r-fallingstar/VRC-Asset-Manager-updates/releases)
+
+#### [DashTsumugi](https://github.com/r-fallingstar/DashTsumugi) — *Open Automotive Platform (Pre-Alpha)*
+
+A lightweight, modular, open-source automotive infotainment retrofit platform (C++20 / Linux / GPL-3.0) designed for vehicles with factory navigation that cannot readily be replaced.
+
+- Targets low-latency rendering, fast startup, and smartphone projection (Android Auto / Apple CarPlay).
+- Designed for local-first operation, vehicle sensor integration (speed, GNSS), and adapters that preserve OEM displays and functions.
+- Currently in an experimental pre-alpha stage with Buildroot bench smoke tests on Raspberry Pi 3 B+ (not yet validated in a vehicle).
 
 #### [Satellite_Image_Downloader](https://github.com/r-fallingstar/Satellite_Image_Downloader) — *Earth Imagery Studio*
 
