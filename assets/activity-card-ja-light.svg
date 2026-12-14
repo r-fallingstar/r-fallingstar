@@ -39,8 +39,8 @@
     <circle cx="410" cy="22" r="5.8" fill="#FCF7FE" />
     <path d="M 410 16.8 L 411.4 20.6 L 415.2 22 L 411.4 23.4 L 410 27.2 L 408.6 23.4 L 404.8 22 L 408.6 20.6 Z" fill="#E49EC2" />
     <text x="410" y="56" font-size="21" font-weight="700" fill="#4B3759">1<tspan font-size="11.5" font-weight="600" fill="#6B547A">日</tspan></text>
-    <text x="410" y="92" font-size="12" font-weight="600" fill="#6B547A">現在の継続日数</text>
-    <text x="410" y="108" font-size="10.5" fill="#8B719C">連続記録</text>
+    <text x="410" y="92" font-size="12" font-weight="600" fill="#6B547A">直近の継続日数</text>
+    <text x="410" y="108" font-size="10.5" fill="#8B719C">直近の連続記録</text>
   </g>
 
   <line x1="538" y1="26" x2="538" y2="108" stroke="#EFE3F5" stroke-width="1" />
@@ -57,13 +57,13 @@
   <!-- Bottom Left: Snapshot Summary -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif" font-size="12" fill="#6B547A">
     <circle cx="42" cy="152" r="3.5" fill="#E49EC2" />
-    <text x="54" y="156" font-weight="600">直近30日：529 件</text>
+    <text x="54" y="156" font-weight="600">直近30日：454 件</text>
     <circle cx="42" cy="178" r="3.5" fill="#B79AD6" />
     <text x="54" y="182">活動日数：50 日 / 年</text>
     <circle cx="42" cy="204" r="3.5" fill="#9CB8E2" />
     <text x="54" y="208">拠点：福井県, 日本</text>
     <circle cx="42" cy="230" r="3.5" fill="#9CC9B0" />
-    <text x="54" y="234">更新：2026-12-13</text>
+    <text x="54" y="234">更新：2026-12-14</text>
   </g>
 
   <!-- Bottom Right: Weekly Activity Area Chart -->
