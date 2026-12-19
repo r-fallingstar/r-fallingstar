@@ -57,13 +57,13 @@
   <!-- Bottom Left: Snapshot Summary -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif" font-size="12" fill="#6B547A">
     <circle cx="42" cy="152" r="3.5" fill="#E49EC2" />
-    <text x="54" y="156" font-weight="600">直近30日：383 件</text>
+    <text x="54" y="156" font-weight="600">直近30日：382 件</text>
     <circle cx="42" cy="178" r="3.5" fill="#B79AD6" />
     <text x="54" y="182">活動日数：51 日 / 年</text>
     <circle cx="42" cy="204" r="3.5" fill="#9CB8E2" />
     <text x="54" y="208">拠点：福井県, 日本</text>
     <circle cx="42" cy="230" r="3.5" fill="#9CC9B0" />
-    <text x="54" y="234">更新：2026-12-18</text>
+    <text x="54" y="234">更新：2026-12-19</text>
   </g>
 
   <!-- Bottom Right: Weekly Activity Area Chart -->
